@@ -38,5 +38,6 @@ Les sources lues sont recopiées dans `sources/` : la construction marche même 
 
 Créée le 10.12 : l'accueil est en ligne, sans tuile encore (« Les premières animations arrivent bientôt »).
 Couleurs disponibles pour les tuiles (`COULEURS`) : violet, orange, bleu, vert.
+Les animations de l'enseignant iront dans `E:/Ecole/Soutien/` (dossier créé le 11.12, vide).
 Le QR code et la feuille à projeter sont dans `qr/` (hors du dépôt), refaits par `qr.mjs` (la bibliothèque `qrcode`
 s'installe au besoin dans un dossier temporaire : `npm install qrcode`).
